@@ -1,0 +1,14 @@
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\bin\Debug\net10.0\LegacyCode.exe
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\bin\Debug\net10.0\LegacyCode.deps.json
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\bin\Debug\net10.0\LegacyCode.runtimeconfig.json
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\bin\Debug\net10.0\LegacyCode.dll
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\bin\Debug\net10.0\LegacyCode.pdb
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.AssemblyInfoInputs.cache
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.AssemblyInfo.cs
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.csproj.CoreCompileInputs.cache
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.dll
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\refint\LegacyCode.dll
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.pdb
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\LegacyCode.genruntimeconfig.cache
+C:\Users\mcalchemist\source\repos\LegacyCode\LegacyCode\obj\Debug\net10.0\ref\LegacyCode.dll
